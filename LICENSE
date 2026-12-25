@@ -1,0 +1,14 @@
+Copyright (c) 2026 JL PRODUCIENDO. All rights reserved.
+
+DOCTOR MIX - Smart Mix Analyzer
+Software propietario de JL PRODUCIENDO.
+
+El código fuente de este proyecto está licenciado bajo términos comerciales /
+propietarios de JL PRODUCIENDO. No se permite su redistribución comercial sin
+autorización expresa del propietario.
+
+Nota sobre dependencias de terceros:
+- JUCE Framework (https://juce.com) — sujeto a su propia licencia
+  (GPLv3 / Licencia Comercial de JUCE).
+- Steinberg VST3 SDK (incluido a través de JUCE) — sujeto a la licencia
+  de Steinberg VST3 SDK.
